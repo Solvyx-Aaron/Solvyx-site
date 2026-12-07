@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact — Solvyx Financial</title>
+  <title>Contact | Solvyx Financial</title>
   <meta name="description" content="Get in touch with Solvyx Financial. Book a 30-minute discovery call, or send a message and I'll get back to you within one business day." />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
@@ -555,7 +555,7 @@
   <!-- ===== Nav ===== -->
   <nav>
     <div class="wrap">
-      <a class="lockup" href="/" aria-label="Solvyx Financial — home">
+      <a class="lockup" href="/" aria-label="Solvyx Financial home">
         <span class="wordmark-line">
           <svg class="x-behind" viewBox="0 0 58 66" aria-hidden="true">
             <line x1="22" y1="11" x2="50" y2="55" stroke="#94AFC8" stroke-width="4.8" stroke-linecap="round" opacity="0.40"/>
@@ -795,7 +795,7 @@
           if (response.ok && data.success) {
             form.reset();
             form.style.display = 'none';
-            showResult('success', "Thanks — your message is on its way. I'll get back to you within one business day.");
+            showResult('success', "Thanks. Your message is on its way. I'll get back to you within one business day.");
           } else {
             showResult('error', (data && data.message) ? data.message : 'Something went wrong. Please try again, or email aaron@solvyxfinancial.com directly.');
             submitBtn.disabled = false;
